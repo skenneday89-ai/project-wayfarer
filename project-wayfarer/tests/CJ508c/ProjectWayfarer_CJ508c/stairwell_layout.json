@@ -1,0 +1,3809 @@
+{
+  "version": "CJ-508c",
+  "unit": "metre",
+  "coordinate_axes": {
+    "X": "port(-) / starboard(+)",
+    "Y": "vertical",
+    "Z": "longitudinal station increasing aft"
+  },
+  "deck_elevations": [
+    0,
+    3.4,
+    6.8
+  ],
+  "stair": {
+    "riser": 0.17,
+    "tread": 0.28,
+    "risers_per_deck": 20,
+    "flights_per_deck": 2,
+    "flight_width": 1.6,
+    "lower_landing": [
+      83.5,
+      85.5
+    ],
+    "flight_start": 85.5,
+    "turn_landing": [
+      88.3,
+      89.8
+    ],
+    "shaft_station": [
+      84,
+      90
+    ],
+    "L2_x": [
+      -10,
+      -7
+    ]
+  },
+  "geometry": [
+    {
+      "name": "LandingDeck0_entry",
+      "center": [
+        4.75,
+        -0.1,
+        84.5
+      ],
+      "size": [
+        5.5,
+        0.2,
+        2.0
+      ],
+      "kind": "landing",
+      "color": "green"
+    },
+    {
+      "name": "LandingDeck1_entry",
+      "center": [
+        4.75,
+        3.3,
+        84.5
+      ],
+      "size": [
+        5.5,
+        0.2,
+        2.0
+      ],
+      "kind": "landing",
+      "color": "green"
+    },
+    {
+      "name": "LandingDeck2_entry",
+      "center": [
+        4.75,
+        6.7,
+        84.5
+      ],
+      "size": [
+        5.5,
+        0.2,
+        2.0
+      ],
+      "kind": "landing",
+      "color": "green"
+    },
+    {
+      "name": "D0_FlightA_Step01",
+      "center": [
+        2.8,
+        0.11,
+        85.64
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_FlightA_Step02",
+      "center": [
+        2.8,
+        0.28,
+        85.92
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_FlightA_Step03",
+      "center": [
+        2.8,
+        0.45,
+        86.2
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_FlightA_Step04",
+      "center": [
+        2.8,
+        0.62,
+        86.48
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_FlightA_Step05",
+      "center": [
+        2.8,
+        0.79,
+        86.76
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_FlightA_Step06",
+      "center": [
+        2.8,
+        0.96,
+        87.04
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_FlightA_Step07",
+      "center": [
+        2.8,
+        1.13,
+        87.32
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_FlightA_Step08",
+      "center": [
+        2.8,
+        1.3,
+        87.6
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_FlightA_Step09",
+      "center": [
+        2.8,
+        1.47,
+        87.88
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_FlightA_Step10",
+      "center": [
+        2.8,
+        1.64,
+        88.16
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_FlightB_Step01",
+      "center": [
+        4.8,
+        1.81,
+        88.16
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_FlightB_Step02",
+      "center": [
+        4.8,
+        1.98,
+        87.88
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_FlightB_Step03",
+      "center": [
+        4.8,
+        2.15,
+        87.6
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_FlightB_Step04",
+      "center": [
+        4.8,
+        2.32,
+        87.32
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_FlightB_Step05",
+      "center": [
+        4.8,
+        2.49,
+        87.04
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_FlightB_Step06",
+      "center": [
+        4.8,
+        2.66,
+        86.76
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_FlightB_Step07",
+      "center": [
+        4.8,
+        2.83,
+        86.48
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_FlightB_Step08",
+      "center": [
+        4.8,
+        3.0,
+        86.2
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_FlightB_Step09",
+      "center": [
+        4.8,
+        3.17,
+        85.92
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_FlightB_Step10",
+      "center": [
+        4.8,
+        3.34,
+        85.64
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D0_TurnLanding",
+      "center": [
+        3.8,
+        1.6,
+        89.05
+      ],
+      "size": [
+        3.6,
+        0.2,
+        1.5
+      ],
+      "kind": "landing",
+      "color": "green"
+    },
+    {
+      "name": "D0_DividerRail_00",
+      "center": [
+        3.825,
+        0.77,
+        85.64
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "D0_DividerRail_01",
+      "center": [
+        3.825,
+        0.94,
+        85.92
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "D0_DividerRail_02",
+      "center": [
+        3.825,
+        1.11,
+        86.2
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "D0_DividerRail_03",
+      "center": [
+        3.825,
+        1.28,
+        86.48
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "D0_DividerRail_04",
+      "center": [
+        3.825,
+        1.45,
+        86.76
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "D0_DividerRail_05",
+      "center": [
+        3.825,
+        1.62,
+        87.04
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "D0_DividerRail_06",
+      "center": [
+        3.825,
+        1.79,
+        87.32
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "D0_DividerRail_07",
+      "center": [
+        3.825,
+        1.96,
+        87.6
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "D0_DividerRail_08",
+      "center": [
+        3.825,
+        2.13,
+        87.88
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "D0_DividerRail_09",
+      "center": [
+        3.825,
+        2.3,
+        88.16
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "D1_FlightA_Step01",
+      "center": [
+        2.8,
+        3.51,
+        85.64
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_FlightA_Step02",
+      "center": [
+        2.8,
+        3.68,
+        85.92
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_FlightA_Step03",
+      "center": [
+        2.8,
+        3.85,
+        86.2
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_FlightA_Step04",
+      "center": [
+        2.8,
+        4.02,
+        86.48
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_FlightA_Step05",
+      "center": [
+        2.8,
+        4.19,
+        86.76
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_FlightA_Step06",
+      "center": [
+        2.8,
+        4.36,
+        87.04
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_FlightA_Step07",
+      "center": [
+        2.8,
+        4.53,
+        87.32
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_FlightA_Step08",
+      "center": [
+        2.8,
+        4.7,
+        87.6
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_FlightA_Step09",
+      "center": [
+        2.8,
+        4.87,
+        87.88
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_FlightA_Step10",
+      "center": [
+        2.8,
+        5.04,
+        88.16
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_FlightB_Step01",
+      "center": [
+        4.8,
+        5.21,
+        88.16
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_FlightB_Step02",
+      "center": [
+        4.8,
+        5.38,
+        87.88
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_FlightB_Step03",
+      "center": [
+        4.8,
+        5.55,
+        87.6
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_FlightB_Step04",
+      "center": [
+        4.8,
+        5.72,
+        87.32
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_FlightB_Step05",
+      "center": [
+        4.8,
+        5.89,
+        87.04
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_FlightB_Step06",
+      "center": [
+        4.8,
+        6.06,
+        86.76
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_FlightB_Step07",
+      "center": [
+        4.8,
+        6.23,
+        86.48
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_FlightB_Step08",
+      "center": [
+        4.8,
+        6.4,
+        86.2
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_FlightB_Step09",
+      "center": [
+        4.8,
+        6.57,
+        85.92
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_FlightB_Step10",
+      "center": [
+        4.8,
+        6.74,
+        85.64
+      ],
+      "size": [
+        1.6,
+        0.12,
+        0.28
+      ],
+      "kind": "tread",
+      "color": "amber"
+    },
+    {
+      "name": "D1_TurnLanding",
+      "center": [
+        3.8,
+        5.0,
+        89.05
+      ],
+      "size": [
+        3.6,
+        0.2,
+        1.5
+      ],
+      "kind": "landing",
+      "color": "green"
+    },
+    {
+      "name": "D1_DividerRail_00",
+      "center": [
+        3.825,
+        4.17,
+        85.64
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "D1_DividerRail_01",
+      "center": [
+        3.825,
+        4.34,
+        85.92
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "D1_DividerRail_02",
+      "center": [
+        3.825,
+        4.51,
+        86.2
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "D1_DividerRail_03",
+      "center": [
+        3.825,
+        4.68,
+        86.48
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "D1_DividerRail_04",
+      "center": [
+        3.825,
+        4.85,
+        86.76
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "D1_DividerRail_05",
+      "center": [
+        3.825,
+        5.02,
+        87.04
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "D1_DividerRail_06",
+      "center": [
+        3.825,
+        5.19,
+        87.32
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "D1_DividerRail_07",
+      "center": [
+        3.825,
+        5.36,
+        87.6
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "D1_DividerRail_08",
+      "center": [
+        3.825,
+        5.53,
+        87.88
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "D1_DividerRail_09",
+      "center": [
+        3.825,
+        5.7,
+        88.16
+      ],
+      "size": [
+        0.15,
+        0.9,
+        0.28
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "GeneratorGallery",
+      "center": [
+        6.3,
+        3.3,
+        71.75
+      ],
+      "size": [
+        2.4,
+        0.2,
+        23.5
+      ],
+      "kind": "walkway",
+      "color": "green"
+    },
+    {
+      "name": "GalleryGuardrail_starboard",
+      "center": [
+        7.575,
+        3.925,
+        71.75
+      ],
+      "size": [
+        0.15,
+        1.05,
+        23.5
+      ],
+      "kind": "guardrail",
+      "color": "cyan"
+    },
+    {
+      "name": "Deck03_Approach",
+      "center": [
+        6.55,
+        -0.1,
+        81.75
+      ],
+      "size": [
+        1.9,
+        0.2,
+        3.5
+      ],
+      "kind": "walkway",
+      "color": "green"
+    },
+    {
+      "name": "Deck01_Approach",
+      "center": [
+        6.55,
+        6.7,
+        81.75
+      ],
+      "size": [
+        1.9,
+        0.2,
+        3.5
+      ],
+      "kind": "walkway",
+      "color": "green"
+    },
+    {
+      "name": "StairWall_Port",
+      "center": [
+        1.81,
+        5.05,
+        87.65
+      ],
+      "size": [
+        0.18,
+        10.1,
+        4.3
+      ],
+      "kind": "wall",
+      "color": "steel"
+    },
+    {
+      "name": "StairWall_Starboard",
+      "center": [
+        5.99,
+        5.05,
+        87.65
+      ],
+      "size": [
+        0.18,
+        10.1,
+        4.3
+      ],
+      "kind": "wall",
+      "color": "steel"
+    },
+    {
+      "name": "StairWall_Aft",
+      "center": [
+        3.9,
+        5.05,
+        89.9
+      ],
+      "size": [
+        4.36,
+        10.1,
+        0.2
+      ],
+      "kind": "wall",
+      "color": "steel"
+    },
+    {
+      "name": "L2Wall_Port",
+      "center": [
+        -10.075,
+        5.05,
+        86.5
+      ],
+      "size": [
+        0.15,
+        10.1,
+        3
+      ],
+      "kind": "wall",
+      "color": "steel"
+    },
+    {
+      "name": "L2Wall_Forward",
+      "center": [
+        -8.5,
+        5.05,
+        84.925
+      ],
+      "size": [
+        3,
+        10.1,
+        0.15
+      ],
+      "kind": "wall",
+      "color": "steel"
+    },
+    {
+      "name": "L2Wall_Aft",
+      "center": [
+        -8.5,
+        5.05,
+        88.075
+      ],
+      "size": [
+        3,
+        10.1,
+        0.15
+      ],
+      "kind": "wall",
+      "color": "steel"
+    },
+    {
+      "name": "L2Wall_StarboardBelowDoor_D0",
+      "center": [
+        -6.925,
+        1.1,
+        85.35
+      ],
+      "size": [
+        0.15,
+        2.2,
+        0.7
+      ],
+      "kind": "wall",
+      "color": "steel"
+    },
+    {
+      "name": "L2Wall_StarboardAboveDoor_D0",
+      "center": [
+        -6.925,
+        1.1,
+        87.65
+      ],
+      "size": [
+        0.15,
+        2.2,
+        0.7
+      ],
+      "kind": "wall",
+      "color": "steel"
+    },
+    {
+      "name": "L2Wall_StarboardHeader_D0",
+      "center": [
+        -6.925,
+        2.8,
+        86.5
+      ],
+      "size": [
+        0.15,
+        1.2,
+        3
+      ],
+      "kind": "wall",
+      "color": "steel"
+    },
+    {
+      "name": "L2Wall_StarboardBelowDoor_D1",
+      "center": [
+        -6.925,
+        4.5,
+        85.35
+      ],
+      "size": [
+        0.15,
+        2.2,
+        0.7
+      ],
+      "kind": "wall",
+      "color": "steel"
+    },
+    {
+      "name": "L2Wall_StarboardAboveDoor_D1",
+      "center": [
+        -6.925,
+        4.5,
+        87.65
+      ],
+      "size": [
+        0.15,
+        2.2,
+        0.7
+      ],
+      "kind": "wall",
+      "color": "steel"
+    },
+    {
+      "name": "L2Wall_StarboardHeader_D1",
+      "center": [
+        -6.925,
+        6.2,
+        86.5
+      ],
+      "size": [
+        0.15,
+        1.2,
+        3
+      ],
+      "kind": "wall",
+      "color": "steel"
+    },
+    {
+      "name": "L2Wall_StarboardBelowDoor_D2",
+      "center": [
+        -6.925,
+        7.9,
+        85.35
+      ],
+      "size": [
+        0.15,
+        2.2,
+        0.7
+      ],
+      "kind": "wall",
+      "color": "steel"
+    },
+    {
+      "name": "L2Wall_StarboardAboveDoor_D2",
+      "center": [
+        -6.925,
+        7.9,
+        87.65
+      ],
+      "size": [
+        0.15,
+        2.2,
+        0.7
+      ],
+      "kind": "wall",
+      "color": "steel"
+    },
+    {
+      "name": "L2Wall_StarboardHeader_D2",
+      "center": [
+        -6.925,
+        9.6,
+        86.5
+      ],
+      "size": [
+        0.15,
+        1.2,
+        3
+      ],
+      "kind": "wall",
+      "color": "steel"
+    },
+    {
+      "name": "L2_Rung_00",
+      "center": [
+        -8.55,
+        0.3225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_01",
+      "center": [
+        -8.55,
+        0.6225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_02",
+      "center": [
+        -8.55,
+        0.9225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_03",
+      "center": [
+        -8.55,
+        1.2225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_04",
+      "center": [
+        -8.55,
+        1.5225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_05",
+      "center": [
+        -8.55,
+        1.8225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_06",
+      "center": [
+        -8.55,
+        2.1225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_07",
+      "center": [
+        -8.55,
+        2.4225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_08",
+      "center": [
+        -8.55,
+        2.7225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_09",
+      "center": [
+        -8.55,
+        3.0225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_10",
+      "center": [
+        -8.55,
+        3.3225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_11",
+      "center": [
+        -8.55,
+        3.6225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_12",
+      "center": [
+        -8.55,
+        3.9225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_13",
+      "center": [
+        -8.55,
+        4.2225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_14",
+      "center": [
+        -8.55,
+        4.5225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_15",
+      "center": [
+        -8.55,
+        4.8225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_16",
+      "center": [
+        -8.55,
+        5.1225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_17",
+      "center": [
+        -8.55,
+        5.4225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_18",
+      "center": [
+        -8.55,
+        5.7225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_19",
+      "center": [
+        -8.55,
+        6.0225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_20",
+      "center": [
+        -8.55,
+        6.3225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_21",
+      "center": [
+        -8.55,
+        6.6225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_22",
+      "center": [
+        -8.55,
+        6.9225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_23",
+      "center": [
+        -8.55,
+        7.2225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_24",
+      "center": [
+        -8.55,
+        7.5225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_25",
+      "center": [
+        -8.55,
+        7.8225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_26",
+      "center": [
+        -8.55,
+        8.1225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_27",
+      "center": [
+        -8.55,
+        8.4225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_28",
+      "center": [
+        -8.55,
+        8.7225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_29",
+      "center": [
+        -8.55,
+        9.0225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_30",
+      "center": [
+        -8.55,
+        9.3225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_31",
+      "center": [
+        -8.55,
+        9.6225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "L2_Rung_32",
+      "center": [
+        -8.55,
+        9.9225,
+        86.465
+      ],
+      "size": [
+        1.5,
+        0.045,
+        0.07
+      ],
+      "kind": "ladder",
+      "color": "amber"
+    },
+    {
+      "name": "Deck0_LobbyFloor",
+      "center": [
+        -2.55,
+        -0.1,
+        84.5
+      ],
+      "size": [
+        8.9,
+        0.2,
+        2.0
+      ],
+      "color": "green"
+    },
+    {
+      "name": "Deck0_LadderAccess",
+      "center": [
+        -2.55,
+        -0.1,
+        86.5
+      ],
+      "size": [
+        8.9,
+        0.2,
+        2.0
+      ],
+      "color": "green"
+    },
+    {
+      "name": "Deck0_HallwayFloor",
+      "center": [
+        6.55,
+        -0.1,
+        81.75
+      ],
+      "size": [
+        1.9,
+        0.2,
+        3.5
+      ],
+      "color": "green"
+    },
+    {
+      "name": "Deck1_LobbyFloor",
+      "center": [
+        -2.55,
+        3.3,
+        84.5
+      ],
+      "size": [
+        8.9,
+        0.2,
+        2.0
+      ],
+      "color": "green"
+    },
+    {
+      "name": "Deck1_LadderAccess",
+      "center": [
+        -2.55,
+        3.3,
+        86.5
+      ],
+      "size": [
+        8.9,
+        0.2,
+        2.0
+      ],
+      "color": "green"
+    },
+    {
+      "name": "Deck1_HallwayFloor",
+      "center": [
+        6.55,
+        3.3,
+        81.75
+      ],
+      "size": [
+        1.9,
+        0.2,
+        3.5
+      ],
+      "color": "green"
+    },
+    {
+      "name": "Deck2_LobbyFloor",
+      "center": [
+        -2.55,
+        6.7,
+        84.5
+      ],
+      "size": [
+        8.9,
+        0.2,
+        2.0
+      ],
+      "color": "green"
+    },
+    {
+      "name": "Deck2_LadderAccess",
+      "center": [
+        -2.55,
+        6.7,
+        86.5
+      ],
+      "size": [
+        8.9,
+        0.2,
+        2.0
+      ],
+      "color": "green"
+    },
+    {
+      "name": "Deck2_HallwayFloor",
+      "center": [
+        6.55,
+        6.7,
+        81.75
+      ],
+      "size": [
+        1.9,
+        0.2,
+        3.5
+      ],
+      "color": "green"
+    },
+    {
+      "name": "EngineeringFloor",
+      "center": [
+        0.0,
+        -0.12,
+        45.0
+      ],
+      "size": [
+        21.0,
+        0.24,
+        78
+      ],
+      "color": "green"
+    },
+    {
+      "name": "ENG_Bulkhead_26_port",
+      "center": [
+        -2.45,
+        1.55,
+        26
+      ],
+      "size": [
+        16.1,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "ENG_Bulkhead_26_starboard",
+      "center": [
+        8.95,
+        1.55,
+        26
+      ],
+      "size": [
+        3.0999999999999996,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "ENG_Bulkhead_44_port",
+      "center": [
+        -2.45,
+        1.55,
+        44
+      ],
+      "size": [
+        16.1,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "ENG_Bulkhead_44_starboard",
+      "center": [
+        8.95,
+        1.55,
+        44
+      ],
+      "size": [
+        3.0999999999999996,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "ENG_Bulkhead_60_port",
+      "center": [
+        -2.45,
+        1.55,
+        60
+      ],
+      "size": [
+        16.1,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "ENG_Bulkhead_60_starboard",
+      "center": [
+        8.95,
+        1.55,
+        60
+      ],
+      "size": [
+        3.0999999999999996,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "ENG_Bulkhead_84_port",
+      "center": [
+        -2.45,
+        1.55,
+        84
+      ],
+      "size": [
+        16.1,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "ENG_Bulkhead_84_starboard",
+      "center": [
+        8.95,
+        1.55,
+        84
+      ],
+      "size": [
+        3.0999999999999996,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "Deck1_ForwardFloor",
+      "center": [
+        0.0,
+        3.28,
+        33.0
+      ],
+      "size": [
+        21.0,
+        0.24,
+        54
+      ],
+      "color": "green"
+    },
+    {
+      "name": "Habitation_AftConnector",
+      "center": [
+        8.25,
+        3.28,
+        83.75
+      ],
+      "size": [
+        4.5,
+        0.24,
+        0.5
+      ],
+      "color": "green"
+    },
+    {
+      "name": "Deck1_AftPortStrip",
+      "center": [
+        -2.575,
+        3.28,
+        87.0
+      ],
+      "size": [
+        8.45,
+        0.24,
+        6
+      ],
+      "color": "green"
+    },
+    {
+      "name": "Deck1_AftStarboardStrip",
+      "center": [
+        8.325,
+        3.28,
+        87.0
+      ],
+      "size": [
+        4.35,
+        0.24,
+        6
+      ],
+      "color": "green"
+    },
+    {
+      "name": "Deck2_ForwardFloor",
+      "center": [
+        0.0,
+        6.68,
+        33.0
+      ],
+      "size": [
+        21.0,
+        0.24,
+        54
+      ],
+      "color": "green"
+    },
+    {
+      "name": "Bridge_AftFloor",
+      "center": [
+        0.0,
+        6.68,
+        72.0
+      ],
+      "size": [
+        21.0,
+        0.24,
+        24
+      ],
+      "color": "green"
+    },
+    {
+      "name": "Deck2_AftPortStrip",
+      "center": [
+        -2.575,
+        6.68,
+        87.0
+      ],
+      "size": [
+        8.45,
+        0.24,
+        6
+      ],
+      "color": "green"
+    },
+    {
+      "name": "Deck2_AftStarboardStrip",
+      "center": [
+        8.325,
+        6.68,
+        87.0
+      ],
+      "size": [
+        4.35,
+        0.24,
+        6
+      ],
+      "color": "green"
+    },
+    {
+      "name": "Hull_Port_D0_end",
+      "center": [
+        -10.6,
+        1.55,
+        45.0
+      ],
+      "size": [
+        0.2,
+        3.1,
+        78
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "Hull_Starboard_D0_end",
+      "center": [
+        10.6,
+        1.55,
+        45.0
+      ],
+      "size": [
+        0.2,
+        3.1,
+        78
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BowEnd_D0",
+      "center": [
+        0.0,
+        1.55,
+        6
+      ],
+      "size": [
+        21.0,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "Hull_Port_D1_0",
+      "center": [
+        -10.6,
+        4.95,
+        30.5
+      ],
+      "size": [
+        0.2,
+        3.1,
+        49
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "Hull_Port_D1_end",
+      "center": [
+        -10.6,
+        4.95,
+        70.5
+      ],
+      "size": [
+        0.2,
+        3.1,
+        27
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "Hull_Starboard_D1_end",
+      "center": [
+        10.6,
+        4.95,
+        45.0
+      ],
+      "size": [
+        0.2,
+        3.1,
+        78
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BowEnd_D1",
+      "center": [
+        0.0,
+        4.95,
+        6
+      ],
+      "size": [
+        21.0,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "Hull_Port_D2_end",
+      "center": [
+        -10.6,
+        8.35,
+        45.0
+      ],
+      "size": [
+        0.2,
+        3.1,
+        78
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "Hull_Starboard_D2_0",
+      "center": [
+        10.6,
+        8.35,
+        30.5
+      ],
+      "size": [
+        0.2,
+        3.1,
+        49
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "Hull_Starboard_D2_end",
+      "center": [
+        10.6,
+        8.35,
+        70.5
+      ],
+      "size": [
+        0.2,
+        3.1,
+        27
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BowEnd_D2",
+      "center": [
+        0.0,
+        8.35,
+        6
+      ],
+      "size": [
+        21.0,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "Generator_MainBody",
+      "center": [
+        -3.0,
+        1.55,
+        72
+      ],
+      "size": [
+        10.5,
+        3.1,
+        12
+      ],
+      "color": "amber"
+    },
+    {
+      "name": "Generator_ControlPanel",
+      "center": [
+        3.2,
+        0.7,
+        72
+      ],
+      "size": [
+        1.0,
+        1.4,
+        2
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "PrimaryPump",
+      "center": [
+        -5.6,
+        1.1,
+        48.3
+      ],
+      "size": [
+        8.5,
+        2.2,
+        6.2
+      ],
+      "color": "amber"
+    },
+    {
+      "name": "BackupPump",
+      "center": [
+        -5.6,
+        1.1,
+        55.8
+      ],
+      "size": [
+        8.5,
+        2.2,
+        6.2
+      ],
+      "color": "amber"
+    },
+    {
+      "name": "Switchgear_Racks",
+      "center": [
+        1.1,
+        1.0,
+        48.5
+      ],
+      "size": [
+        2.2,
+        2,
+        3.2
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "LifeSupport_Racks",
+      "center": [
+        1.1,
+        1.0,
+        55.0
+      ],
+      "size": [
+        2.2,
+        2,
+        3.2
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "BatteryEnclosure",
+      "center": [
+        -6.5,
+        1.2,
+        39
+      ],
+      "size": [
+        5.2,
+        2.4,
+        5
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "WorkshopFabricator",
+      "center": [
+        -6.8,
+        0.85,
+        31.5
+      ],
+      "size": [
+        3.8,
+        1.7,
+        3
+      ],
+      "color": "amber"
+    },
+    {
+      "name": "WorkshopBench",
+      "center": [
+        1.5,
+        0.5,
+        36.5
+      ],
+      "size": [
+        3,
+        1,
+        5
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "CargoContainerA",
+      "center": [
+        -5.5,
+        1.0,
+        22
+      ],
+      "size": [
+        4,
+        2,
+        3
+      ],
+      "color": "amber"
+    },
+    {
+      "name": "CargoContainerB",
+      "center": [
+        2.0,
+        0.8,
+        12
+      ],
+      "size": [
+        3.5,
+        1.6,
+        4
+      ],
+      "color": "amber"
+    },
+    {
+      "name": "HAB_D01_LabEntry_0",
+      "center": [
+        -5.65,
+        4.95,
+        18
+      ],
+      "size": [
+        9.7,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_D01_LabEntry_end",
+      "center": [
+        5.65,
+        4.95,
+        18
+      ],
+      "size": [
+        9.7,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_PortPassage_0",
+      "center": [
+        -1.5,
+        4.95,
+        20.6
+      ],
+      "size": [
+        0.2,
+        3.1,
+        5.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_PortPassage_1",
+      "center": [
+        -1.5,
+        4.95,
+        30.0
+      ],
+      "size": [
+        0.2,
+        3.1,
+        10.4
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_PortPassage_2",
+      "center": [
+        -1.5,
+        4.95,
+        42.0
+      ],
+      "size": [
+        0.2,
+        3.1,
+        10.4
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_PortPassage_3",
+      "center": [
+        -1.5,
+        4.95,
+        52.5
+      ],
+      "size": [
+        0.2,
+        3.1,
+        7.4
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_PortPassage_end",
+      "center": [
+        -1.5,
+        4.95,
+        58.9
+      ],
+      "size": [
+        0.2,
+        3.1,
+        2.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_StbdPassage_0",
+      "center": [
+        1.5,
+        4.95,
+        20.6
+      ],
+      "size": [
+        0.2,
+        3.1,
+        5.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_StbdPassage_1",
+      "center": [
+        1.5,
+        4.95,
+        30.0
+      ],
+      "size": [
+        0.2,
+        3.1,
+        10.4
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_StbdPassage_2",
+      "center": [
+        1.5,
+        4.95,
+        42.0
+      ],
+      "size": [
+        0.2,
+        3.1,
+        10.4
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_StbdPassage_3",
+      "center": [
+        1.5,
+        4.95,
+        52.5
+      ],
+      "size": [
+        0.2,
+        3.1,
+        7.4
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_StbdPassage_end",
+      "center": [
+        1.5,
+        4.95,
+        58.9
+      ],
+      "size": [
+        0.2,
+        3.1,
+        2.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_PortRoomBulkhead_S30_end",
+      "center": [
+        -6.05,
+        4.95,
+        30
+      ],
+      "size": [
+        8.9,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_StbdRoomBulkhead_S30_end",
+      "center": [
+        6.05,
+        4.95,
+        30
+      ],
+      "size": [
+        8.9,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_PortRoomBulkhead_S42_end",
+      "center": [
+        -6.05,
+        4.95,
+        42
+      ],
+      "size": [
+        8.9,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_StbdRoomBulkhead_S42_end",
+      "center": [
+        6.05,
+        4.95,
+        42
+      ],
+      "size": [
+        8.9,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_PortRoomBulkhead_S54_end",
+      "center": [
+        -6.05,
+        4.95,
+        54
+      ],
+      "size": [
+        8.9,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_StbdRoomBulkhead_S54_end",
+      "center": [
+        6.05,
+        4.95,
+        54
+      ],
+      "size": [
+        8.9,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_BunksA_Stack0_Lower",
+      "center": [
+        -8.8,
+        3.85,
+        32
+      ],
+      "size": [
+        1.05,
+        0.5,
+        1.95
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_BunksA_Stack0_Upper",
+      "center": [
+        -8.8,
+        5.12,
+        32
+      ],
+      "size": [
+        1.05,
+        0.5,
+        1.95
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_BunksA_Stack1_Lower",
+      "center": [
+        -8.8,
+        3.85,
+        40
+      ],
+      "size": [
+        1.05,
+        0.5,
+        1.95
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_BunksA_Stack1_Upper",
+      "center": [
+        -8.8,
+        5.12,
+        40
+      ],
+      "size": [
+        1.05,
+        0.5,
+        1.95
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_BunksA_Stack2_Lower",
+      "center": [
+        -4.6,
+        3.85,
+        39.5
+      ],
+      "size": [
+        1.05,
+        0.5,
+        1.95
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_BunksA_Stack2_Upper",
+      "center": [
+        -4.6,
+        5.12,
+        39.5
+      ],
+      "size": [
+        1.05,
+        0.5,
+        1.95
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_BunksB_Stack0_Lower",
+      "center": [
+        8.8,
+        3.85,
+        32
+      ],
+      "size": [
+        1.05,
+        0.5,
+        1.95
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_BunksB_Stack0_Upper",
+      "center": [
+        8.8,
+        5.12,
+        32
+      ],
+      "size": [
+        1.05,
+        0.5,
+        1.95
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_BunksB_Stack1_Lower",
+      "center": [
+        8.8,
+        3.85,
+        40
+      ],
+      "size": [
+        1.05,
+        0.5,
+        1.95
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_BunksB_Stack1_Upper",
+      "center": [
+        8.8,
+        5.12,
+        40
+      ],
+      "size": [
+        1.05,
+        0.5,
+        1.95
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_BunksB_Stack2_Lower",
+      "center": [
+        4.6,
+        3.85,
+        39.5
+      ],
+      "size": [
+        1.05,
+        0.5,
+        1.95
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_BunksB_Stack2_Upper",
+      "center": [
+        4.6,
+        5.12,
+        39.5
+      ],
+      "size": [
+        1.05,
+        0.5,
+        1.95
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_MessTable",
+      "center": [
+        -6,
+        3.8,
+        24
+      ],
+      "size": [
+        3,
+        0.8,
+        2.5
+      ],
+      "color": "amber"
+    },
+    {
+      "name": "HAB_Galley",
+      "center": [
+        -9,
+        3.9,
+        21
+      ],
+      "size": [
+        2,
+        1,
+        3
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_Recreation",
+      "center": [
+        6,
+        3.9,
+        24
+      ],
+      "size": [
+        2.5,
+        1,
+        2
+      ],
+      "color": "amber"
+    },
+    {
+      "name": "HAB_LabAnalysis",
+      "center": [
+        -7,
+        3.9,
+        11
+      ],
+      "size": [
+        4,
+        1,
+        1.6
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_LabSamples",
+      "center": [
+        6,
+        4.2,
+        12
+      ],
+      "size": [
+        3,
+        1.6,
+        2
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_MedBed0",
+      "center": [
+        -7,
+        3.9,
+        45
+      ],
+      "size": [
+        2.1,
+        1,
+        1.1
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_MedBed1",
+      "center": [
+        -7,
+        3.9,
+        50
+      ],
+      "size": [
+        2.1,
+        1,
+        1.1
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_Hygiene",
+      "center": [
+        7,
+        4.4,
+        48
+      ],
+      "size": [
+        3,
+        2,
+        2
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "BRG_Isolation_DBRG_0",
+      "center": [
+        -5.65,
+        8.35,
+        24
+      ],
+      "size": [
+        9.7,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_Isolation_DBRG_end",
+      "center": [
+        5.65,
+        8.35,
+        24
+      ],
+      "size": [
+        9.7,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_PortPassage_1",
+      "center": [
+        -1.5,
+        8.35,
+        36.0
+      ],
+      "size": [
+        0.2,
+        3.1,
+        10.4
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_PortPassage_2",
+      "center": [
+        -1.5,
+        8.35,
+        48.0
+      ],
+      "size": [
+        0.2,
+        3.1,
+        10.4
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_PortPassage_3",
+      "center": [
+        -1.5,
+        8.35,
+        60.5
+      ],
+      "size": [
+        0.2,
+        3.1,
+        11.4
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_PortPassage_4",
+      "center": [
+        -1.5,
+        8.35,
+        72.5
+      ],
+      "size": [
+        0.2,
+        3.1,
+        9.4
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_PortPassage_end",
+      "center": [
+        -1.5,
+        8.35,
+        81.4
+      ],
+      "size": [
+        0.2,
+        3.1,
+        5.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_StbdPassage_1",
+      "center": [
+        1.5,
+        8.35,
+        36.0
+      ],
+      "size": [
+        0.2,
+        3.1,
+        10.4
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_StbdPassage_2",
+      "center": [
+        1.5,
+        8.35,
+        48.0
+      ],
+      "size": [
+        0.2,
+        3.1,
+        10.4
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_StbdPassage_3",
+      "center": [
+        1.5,
+        8.35,
+        60.5
+      ],
+      "size": [
+        0.2,
+        3.1,
+        11.4
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_StbdPassage_4",
+      "center": [
+        1.5,
+        8.35,
+        72.5
+      ],
+      "size": [
+        0.2,
+        3.1,
+        9.4
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_StbdPassage_end",
+      "center": [
+        1.5,
+        8.35,
+        81.4
+      ],
+      "size": [
+        0.2,
+        3.1,
+        5.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_PortDivision_S36_end",
+      "center": [
+        -6.05,
+        8.35,
+        36
+      ],
+      "size": [
+        8.9,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_StbdDivision_S36_end",
+      "center": [
+        6.05,
+        8.35,
+        36
+      ],
+      "size": [
+        8.9,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_PortDivision_S48_end",
+      "center": [
+        -6.05,
+        8.35,
+        48
+      ],
+      "size": [
+        8.9,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_StbdDivision_S48_end",
+      "center": [
+        6.05,
+        8.35,
+        48
+      ],
+      "size": [
+        8.9,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_PortDivision_S60_end",
+      "center": [
+        -6.05,
+        8.35,
+        60
+      ],
+      "size": [
+        8.9,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_StbdDivision_S60_end",
+      "center": [
+        6.05,
+        8.35,
+        60
+      ],
+      "size": [
+        8.9,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_PortDivision_S72_end",
+      "center": [
+        -6.05,
+        8.35,
+        72
+      ],
+      "size": [
+        8.9,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_StbdDivision_S72_end",
+      "center": [
+        6.05,
+        8.35,
+        72
+      ],
+      "size": [
+        8.9,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_Station_Helm",
+      "center": [
+        -5,
+        7.4,
+        12
+      ],
+      "size": [
+        2,
+        1.2,
+        1.6
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "BRG_Station_Navigation",
+      "center": [
+        4,
+        7.4,
+        12
+      ],
+      "size": [
+        2,
+        1.2,
+        1.6
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "BRG_Station_Sensors",
+      "center": [
+        -5,
+        7.4,
+        19
+      ],
+      "size": [
+        2,
+        1.2,
+        1.6
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "BRG_Station_Captain",
+      "center": [
+        4,
+        7.4,
+        19
+      ],
+      "size": [
+        2,
+        1.2,
+        1.6
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "BRG_OpsConsole0",
+      "center": [
+        -7,
+        7.4,
+        30
+      ],
+      "size": [
+        2.5,
+        1.2,
+        1.5
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "BRG_OpsConsole1",
+      "center": [
+        -7,
+        7.4,
+        42
+      ],
+      "size": [
+        2.5,
+        1.2,
+        1.5
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "BRG_OpsConsole2",
+      "center": [
+        -7,
+        7.4,
+        54
+      ],
+      "size": [
+        2.5,
+        1.2,
+        1.5
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "BRG_OpsConsole3",
+      "center": [
+        -7,
+        7.4,
+        67
+      ],
+      "size": [
+        2.5,
+        1.2,
+        1.5
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "BRG_CommsRack",
+      "center": [
+        6,
+        7.7,
+        42
+      ],
+      "size": [
+        2,
+        1.8,
+        2
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "BRG_DockingControl",
+      "center": [
+        7,
+        7.6,
+        56
+      ],
+      "size": [
+        2,
+        1.6,
+        2
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "BRG_Armoury",
+      "center": [
+        -8,
+        7.8,
+        56
+      ],
+      "size": [
+        2,
+        2,
+        3
+      ],
+      "color": "amber"
+    },
+    {
+      "name": "BRG_SystemsRack",
+      "center": [
+        -7,
+        7.7,
+        77
+      ],
+      "size": [
+        2,
+        1.8,
+        2
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_DockAftBulkhead_port",
+      "center": [
+        -5.95,
+        4.95,
+        60
+      ],
+      "size": [
+        9.1,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_CaptainAftBulkhead_starboard",
+      "center": [
+        6.05,
+        4.95,
+        60
+      ],
+      "size": [
+        8.9,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_CaptainBed",
+      "center": [
+        7,
+        3.9,
+        57
+      ],
+      "size": [
+        2.1,
+        1,
+        1.3
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_DockingConsole",
+      "center": [
+        -7,
+        4.2,
+        56
+      ],
+      "size": [
+        1.5,
+        1.6,
+        1.5
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "BRG_FirstRooms_Divider_Port",
+      "center": [
+        -6.05,
+        8.35,
+        30
+      ],
+      "size": [
+        8.9,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_FirstRooms_Passage_Port_0",
+      "center": [
+        -1.5,
+        8.35,
+        25.1
+      ],
+      "size": [
+        0.2,
+        3.1,
+        2.1999999999999993
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_FirstRooms_Passage_Port_1",
+      "center": [
+        -1.5,
+        8.35,
+        30.0
+      ],
+      "size": [
+        0.2,
+        3.1,
+        4.400000000000002
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_FirstRooms_Passage_Port_2",
+      "center": [
+        -1.5,
+        8.35,
+        34.9
+      ],
+      "size": [
+        0.2,
+        3.1,
+        2.200000000000003
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_FirstRooms_Divider_Starboard",
+      "center": [
+        6.05,
+        8.35,
+        30
+      ],
+      "size": [
+        8.9,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_FirstRooms_Passage_Starboard_0",
+      "center": [
+        1.5,
+        8.35,
+        25.1
+      ],
+      "size": [
+        0.2,
+        3.1,
+        2.1999999999999993
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_FirstRooms_Passage_Starboard_1",
+      "center": [
+        1.5,
+        8.35,
+        30.0
+      ],
+      "size": [
+        0.2,
+        3.1,
+        4.400000000000002
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "BRG_FirstRooms_Passage_Starboard_2",
+      "center": [
+        1.5,
+        8.35,
+        34.9
+      ],
+      "size": [
+        0.2,
+        3.1,
+        2.200000000000003
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "Habitation_StairLobbyPortHull",
+      "center": [
+        -10.6,
+        4.95,
+        87
+      ],
+      "size": [
+        0.2,
+        3.1,
+        6
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "Habitation_StairLobbyStarboardHull",
+      "center": [
+        10.6,
+        4.95,
+        87
+      ],
+      "size": [
+        0.2,
+        3.1,
+        6
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "Habitation_StairLobbyAftBulkhead",
+      "center": [
+        -2.5,
+        4.95,
+        90
+      ],
+      "size": [
+        15.9,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "Habitation_StairOpeningEdge_Port",
+      "center": [
+        -4.2,
+        3.95,
+        84
+      ],
+      "size": [
+        11.7,
+        1.1,
+        0.15
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "Habitation_StairOpeningEdge_Starboard",
+      "center": [
+        9.1,
+        3.95,
+        84
+      ],
+      "size": [
+        2.8,
+        1.1,
+        0.15
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "Bridge_StairLobbyPortHull",
+      "center": [
+        -10.6,
+        8.35,
+        87
+      ],
+      "size": [
+        0.2,
+        3.1,
+        6
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "Bridge_StairLobbyStarboardHull",
+      "center": [
+        10.6,
+        8.35,
+        87
+      ],
+      "size": [
+        0.2,
+        3.1,
+        6
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "Bridge_StairLobbyAftBulkhead",
+      "center": [
+        -2.5,
+        8.35,
+        90
+      ],
+      "size": [
+        15.9,
+        3.1,
+        0.2
+      ],
+      "color": "steel"
+    },
+    {
+      "name": "HAB_GeneratorCrossBridge_Extended",
+      "center": [
+        3.0,
+        3.3,
+        61.0
+      ],
+      "size": [
+        9.0,
+        0.2,
+        2.0
+      ],
+      "color": "green"
+    },
+    {
+      "name": "HAB_CrossBridge_AftRail",
+      "center": [
+        1.75,
+        3.925,
+        62.05
+      ],
+      "size": [
+        6.5,
+        1.05,
+        0.12
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "HAB_CrossBridge_ForwardRail",
+      "center": [
+        3.35,
+        3.925,
+        59.95
+      ],
+      "size": [
+        3.3,
+        1.05,
+        0.12
+      ],
+      "color": "cyan"
+    },
+    {
+      "name": "GalleryGuardrail_port_from_crossing",
+      "center": [
+        5.025,
+        3.925,
+        72.75
+      ],
+      "size": [
+        0.15,
+        1.05,
+        21.5
+      ],
+      "color": "cyan"
+    }
+  ],
+  "hull": {
+    "length": 96,
+    "beam": 22,
+    "deck_elevations": [
+      0,
+      3.4,
+      6.8
+    ],
+    "status": "structural greybox; room walls provisional"
+  },
+  "layout_source": {
+    "engineering": "GA-103 Rev G + Construction Rev I/J, 96m extension, later open cargo/pump/workshop corrections",
+    "habitation": "GA-102 Rev E room topology, updated aft generator/stair alignment to 96m",
+    "bridge": "GA-101 Rev B room allocations + Construction Rev G/I secondary door proposals",
+    "stairwell": "GA-201 Rev B, CJ-503 traversal geometry",
+    "limitations": "Door openings represented, not all motorized; hull taper/docking vestibules incomplete"
+  },
+  "corrections": [
+    "Generator gallery port guardrail split for transverse access",
+    "Aft cross-bridge guardrail ends at gallery edge",
+    "Captain room enclosed starboard with no generator gallery doorway",
+    "Docking room port side with aft bulkhead",
+    "First two bridge operations rooms divided at Z30 and each given corridor door",
+    "Removed remaining cross-gallery transverse barrier and enclosed aft stair lobby on upper decks",
+    "Extended habitation crossing to Z62 and added side rails; removed bridge-deck stair opening rails"
+  ]
+}

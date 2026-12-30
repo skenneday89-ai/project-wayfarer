@@ -1,0 +1,13 @@
+config_version=5
+
+[application]
+config/name="Wayfarer CJ-508c Walkway Extension and Bridge Rail Removal"
+run/main_scene="res://World.tscn"
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
