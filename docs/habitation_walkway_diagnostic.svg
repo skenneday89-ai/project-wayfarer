@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="720" viewBox="0 0 900 720" role="img" aria-labelledby="title desc">
+  <title id="title">Habitation Generator Walkway Diagnostic</title>
+  <desc id="desc">Exact top-down diagnostic of the habitation generator gallery, cross-bridge, existing railings, and aft bulkheads from stairwell_layout.json.</desc>
+
+  <rect width="900" height="720" fill="#f7f9fb"/>
+  <text x="24" y="34" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#17202a">
+    Habitation Generator Walkway - Exact CJ-508c Geometry
+  </text>
+  <text x="24" y="58" font-family="Arial, sans-serif" font-size="13" fill="#566573">
+    Top-down X/Z view: X port negative / starboard positive; Z increases aft. One unit = 28 px in X and 18 px in Z.
+  </text>
+
+  <!-- Coordinate grid -->
+  <g stroke="#d7dde3" stroke-width="1">
+    <line x1="450" y1="76" x2="450" y2="508"/>
+    <line x1="170" y1="76" x2="170" y2="508"/>
+    <line x1="730" y1="76" x2="730" y2="508"/>
+  </g>
+  <g fill="#566573" font-family="Arial, sans-serif" font-size="11" text-anchor="middle">
+    <text x="450" y="526">X 0</text>
+    <text x="170" y="526">X -10</text>
+    <text x="730" y="526">X +10</text>
+  </g>
+  <g fill="#566573" font-family="Arial, sans-serif" font-size="11" text-anchor="end">
+    <text x="142" y="80">Z 60 (forward edge)</text>
+    <text x="142" y="224">Z 68</text>
+    <text x="142" y="368">Z 76</text>
+    <text x="142" y="512">Z 84 (aft extent)</text>
+  </g>
+  <g stroke="#cbd3da" stroke-width="1" stroke-dasharray="4 4">
+    <line x1="156" y1="76" x2="744" y2="76"/>
+    <line x1="156" y1="220" x2="744" y2="220"/>
+    <line x1="156" y1="364" x2="744" y2="364"/>
+    <line x1="156" y1="508" x2="744" y2="508"/>
+  </g>
+
+  <!-- Coordinate mapping:
+       x_px = 450 + X * 28
+       z_px = 40 + (Z - 58) * 18
+  -->
+
+  <!-- Captain's quarters aft bulkhead: center (6.05,4.95,60), size (8.9,3.1,0.2) -->
+  <rect x="494.8" y="74.2" width="249.2" height="3.6" fill="#7f8c8d" stroke="#566573" stroke-width="1"/>
+  <text x="760" y="74" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#566573">
+    HAB_CaptainAftBulkhead_starboard
+  </text>
+  <text x="760" y="90" font-family="Arial, sans-serif" font-size="11" fill="#566573">
+    center (6.05,4.95,60) size (8.9,3.1,0.2)
+  </text>
+  <text x="760" y="106" font-family="Arial, sans-serif" font-size="11" fill="#566573">
+    X 1.6 to 10.5 | Z 59.9 to 60.1
+  </text>
+
+  <!-- Docking room aft bulkhead: center (-5.95,4.95,60), size (9.1,3.1,0.2) -->
+  <rect x="156" y="74.2" width="254.8" height="3.6" fill="#7f8c8d" stroke="#566573" stroke-width="1"/>
+  <text x="140" y="74" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#566573" text-anchor="end">
+    HAB_DockAftBulkhead_port
+  </text>
+  <text x="140" y="90" font-family="Arial, sans-serif" font-size="11" fill="#566573" text-anchor="end">
+    center (-5.95,4.95,60) size (9.1,3.1,0.2)
+  </text>
+  <text x="140" y="106" font-family="Arial, sans-serif" font-size="11" fill="#566573" text-anchor="end">
+    X -10.5 to -1.4 | Z 59.9 to 60.1
+  </text>
+
+  <!-- Cross-bridge: center (3,3.3,61), size (9,0.2,2) -->
+  <rect x="408" y="76" width="252" height="36" rx="2" fill="#92cfb8" stroke="#2d7d66" stroke-width="2"/>
+  <text x="534" y="132" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2d6654" text-anchor="middle">
+    HAB_GeneratorCrossBridge_Extended
+  </text>
+  <text x="534" y="148" font-family="Arial, sans-serif" font-size="11" fill="#2d6654" text-anchor="middle">
+    center (3.0,3.3,61.0) size (9.0,0.2,2.0)
+  </text>
+  <text x="534" y="164" font-family="Arial, sans-serif" font-size="11" fill="#2d6654" text-anchor="middle">
+    X -1.5 to 7.5 | Z 60.0 to 62.0
+  </text>
+
+  <!-- Aft cross-bridge railing: center (1.75,3.925,62.05), size (6.5,1.05,0.12) -->
+  <rect x="408" y="111.82" width="182" height="2.16" fill="#63a8c3" stroke="#28728f" stroke-width="1"/>
+  <text x="590" y="121" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#28728f">
+    HAB_CrossBridge_AftRail
+  </text>
+  <text x="590" y="137" font-family="Arial, sans-serif" font-size="11" fill="#28728f">
+    center (1.75,3.925,62.05) size (6.5,1.05,0.12)
+  </text>
+  <text x="590" y="153" font-family="Arial, sans-serif" font-size="11" fill="#28728f">
+    X -1.5 to 5.0 | Z 61.99 to 62.11
+  </text>
+
+  <!-- Forward cross-bridge railing: center (3.35,3.925,59.95), size (3.3,1.05,0.12) -->
+  <rect x="497.6" y="74.02" width="92.4" height="2.16" fill="#63a8c3" stroke="#28728f" stroke-width="1"/>
+  <text x="654" y="185" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#28728f">
+    HAB_CrossBridge_ForwardRail
+  </text>
+  <text x="654" y="201" font-family="Arial, sans-serif" font-size="11" fill="#28728f">
+    center (3.35,3.925,59.95) size (3.3,1.05,0.12)
+  </text>
+  <text x="654" y="217" font-family="Arial, sans-serif" font-size="11" fill="#28728f">
+    X 1.7 to 5.0 | Z 59.89 to 60.01
+  </text>
+
+  <!-- Generator gallery: center (6.3,3.3,71.75), size (2.4,0.2,23.5) -->
+  <rect x="592.8" y="76" width="67.2" height="423" rx="2" fill="#bfe2d2" stroke="#2d7d66" stroke-width="2"/>
+  <text x="626.4" y="320" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2d6654" text-anchor="middle">
+    <tspan x="626.4">GeneratorGallery</tspan>
+  </text>
+  <text x="626.4" y="336" font-family="Arial, sans-serif" font-size="11" fill="#2d6654" text-anchor="middle">
+    <tspan x="626.4">center (6.3,3.3,71.75)</tspan>
+  </text>
+  <text x="626.4" y="352" font-family="Arial, sans-serif" font-size="11" fill="#2d6654" text-anchor="middle">
+    <tspan x="626.4">size (2.4,0.2,23.5)</tspan>
+  </text>
+  <text x="626.4" y="368" font-family="Arial, sans-serif" font-size="11" fill="#2d6654" text-anchor="middle">
+    <tspan x="626.4">X 5.1 to 7.5</tspan>
+  </text>
+  <text x="626.4" y="384" font-family="Arial, sans-serif" font-size="11" fill="#2d6654" text-anchor="middle">
+    <tspan x="626.4">Z 60.0 to 83.5</tspan>
+  </text>
+
+  <!-- Starboard gallery railing: center (7.575,3.925,71.75), size (0.15,1.05,23.5) -->
+  <rect x="660" y="76" width="4.2" height="423" fill="#63a8c3" stroke="#28728f" stroke-width="1"/>
+  <text x="790" y="280" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#28728f" text-anchor="end">
+    GalleryGuardrail_starboard
+  </text>
+  <text x="790" y="296" font-family="Arial, sans-serif" font-size="11" fill="#28728f" text-anchor="end">
+    center (7.575,3.925,71.75)
+  </text>
+  <text x="790" y="312" font-family="Arial, sans-serif" font-size="11" fill="#28728f" text-anchor="end">
+    size (0.15,1.05,23.5)
+  </text>
+  <text x="790" y="328" font-family="Arial, sans-serif" font-size="11" fill="#28728f" text-anchor="end">
+    X 7.5 to 7.65 | Z 60.0 to 83.5
+  </text>
+
+  <!-- Port gallery railing: center (5.025,3.925,72.75), size (0.15,1.05,21.5) -->
+  <rect x="588.6" y="112" width="4.2" height="387" fill="#63a8c3" stroke="#28728f" stroke-width="1"/>
+  <text x="568" y="265" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#28728f" text-anchor="end">
+    GalleryGuardrail_port_from_crossing
+  </text>
+  <text x="568" y="281" font-family="Arial, sans-serif" font-size="11" fill="#28728f" text-anchor="end">
+    center (5.025,3.925,72.75)
+  </text>
+  <text x="568" y="297" font-family="Arial, sans-serif" font-size="11" fill="#28728f" text-anchor="end">
+    size (0.15,1.05,21.5)
+  </text>
+  <text x="568" y="313" font-family="Arial, sans-serif" font-size="11" fill="#28728f" text-anchor="end">
+    X 4.95 to 5.1 | Z 62.0 to 83.5
+  </text>
+
+  <!-- Legend -->
+  <g font-family="Arial, sans-serif" font-size="12">
+    <rect x="24" y="570" width="22" height="16" fill="#bfe2d2" stroke="#2d7d66"/>
+    <text x="52" y="583" fill="#17202a">Generator gallery / cross-bridge walkway</text>
+    <rect x="24" y="596" width="22" height="16" fill="#63a8c3" stroke="#28728f"/>
+    <text x="52" y="609" fill="#17202a">Existing railing</text>
+    <rect x="24" y="622" width="22" height="16" fill="#7f8c8d" stroke="#566573"/>
+    <text x="52" y="635" fill="#17202a">Captain / docking aft bulkheads</text>
+  </g>
+
+  <text x="24" y="688" font-family="Arial, sans-serif" font-size="11" fill="#566573">
+    Source: stairwell_layout.json geometry entries; Y elevation omitted for top-down projection.
+  </text>
+  <text x="876" y="688" font-family="Arial, sans-serif" font-size="11" fill="#566573" text-anchor="end">
+    Z increases aft
+  </text>
+</svg>

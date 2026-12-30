@@ -3778,6 +3778,20 @@
         21.5
       ],
       "color": "cyan"
+    },
+    {
+      "name": "HAB_CrossBridge_PortEndRail",
+      "center": [
+        -1.5,
+        3.925,
+        61.0
+      ],
+      "size": [
+        0.15,
+        1.05,
+        2.0
+      ],
+      "color": "cyan"
     }
   ],
   "hull": {
