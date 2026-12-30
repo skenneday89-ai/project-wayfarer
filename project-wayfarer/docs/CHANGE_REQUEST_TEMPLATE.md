@@ -1,0 +1,14 @@
+# Change request
+- Baseline commit / version:
+- User's exact requested change:
+- Approved drawing / coordinate reference:
+- Target scene and node(s):
+- Allowed changes:
+- Explicitly excluded changes:
+- Before coordinates and dimensions:
+- After coordinates and dimensions:
+- Diff reviewed:
+- Static validation:
+- Godot headless validation:
+- Manual traversal result (user):
+- Approval status: PENDING

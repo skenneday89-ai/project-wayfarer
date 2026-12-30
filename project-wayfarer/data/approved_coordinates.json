@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1",
+  "status": "partial_approved_dimensions_not_a_complete_coordinate_schedule",
+  "units": "metres",
+  "coordinate_convention": "Godot Y up; exact origin and longitudinal station transform MUST be verified against source project",
+  "hull": {
+    "length_m": 96,
+    "max_beam_m": 22
+  },
+  "deck_floor_elevations_y_m": [
+    0,
+    3.4,
+    6.8
+  ],
+  "engineering_nominal_compartment_lengths_m": {
+    "cargo": 20,
+    "workshop_batteries": 18,
+    "combined_pumps": 16,
+    "generator": 24,
+    "aft_stairwell": 6
+  },
+  "stair": {
+    "riser_m": 0.17,
+    "tread_m": 0.28,
+    "tread_thickness_m": 0.12,
+    "configuration": "switchback"
+  },
+  "generator_gallery": {
+    "nominal_width_m": 2.4
+  },
+  "room_wall_coordinates": null,
+  "door_coordinates": null,
+  "habitation_missing_railing_endpoints": null,
+  "source_files_verified": false,
+  "note": "Do not generate geometry from unknown fields; recover original approved coordinate manifest and verify."
+}
