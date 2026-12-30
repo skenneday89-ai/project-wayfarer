@@ -15,3 +15,16 @@
 - Confirmed the three PDFs currently in `blueprints/` are proposal/review copies, not approved final construction drawings.
 - No geometry, scripts, or gameplay systems changed.
 - Status: **STATIC VALIDATION COMPLETE; FINDINGS PENDING USER REVIEW**. No corrections authorized.
+
+## CJ-510: Bridge console/armoury collision correction
+- Moved only `BRG_OpsConsole2` in `stairwell_layout.json`.
+- Old center: `[-7, 7.4, 54]`
+- New center: `[-7, 7.4, 51.5]`
+- Unchanged size: `[2.5, 1.2, 1.5]`
+- The move stays within the existing S48-S60 port-side bridge room and away from `BRG_Armoury`.
+- No other geometry or gameplay system was changed.
+- JSON parsed successfully.
+- Static AABB screening reported no intersection with any other geometry.
+- Godot 4.8.6 headless editor import and 300-frame scene startup checks exited successfully.
+- In-engine visual inspection and player traversal remain unverified.
+- Status: **IMPLEMENTED; WAITING FOR USER IN-ENGINE TESTING AND APPROVAL**

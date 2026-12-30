@@ -10,6 +10,8 @@
 
 **CJ-509:** Static three-deck validation report completed at `docs/CJ-509_VALIDATION.md`. Findings are pending user review; no geometry, scripts, or gameplay systems changed. Corrections require explicit approval.
 
-**Next action:** user review of CJ-509 findings and clarification of authoritative post-CJ-508 blueprint/coordinate sources before any corrective implementation.
+**CJ-510:** The confirmed bridge equipment collision was corrected by moving only `BRG_OpsConsole2` from `[-7, 7.4, 54]` to `[-7, 7.4, 51.5]`; size remains `[2.5, 1.2, 1.5]`. The new position is within the existing S48-S60 port-side bridge room. Static AABB screening found no intersection with the armoury, walls, doorways or other geometry. `stairwell_layout.json` parsed successfully. Godot 4.8.6 headless editor import and 300-frame scene startup checks exited successfully; visual inspection and player traversal remain unverified.
+
+**Next action:** wait for user in-engine testing and approval of CJ-510. The complete three-deck layout remains unapproved for broader milestone sign-off.
 
 **Constraints:** Godot 4.8; three decks; 96 m ship length; 22 m maximum beam; approved room arrangements preserved. No new engineering features until geometry correction is accepted.
