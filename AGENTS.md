@@ -9,4 +9,3 @@
 7. Before editing: make a checkpoint commit or branch; inspect diffs after editing. Run static checks and Godot headless import/tests if executable is available. Never claim in-engine traversal passed unless actually tested.
 8. Update `docs/CHANGELOG.md` and `docs/CURRENT_STATE.md` with what changed, what was tested and what remains unverified. Only the user can approve a milestone.
 9. If an archive, blueprint or previous source file is missing, say so. Never invent an earlier project's contents or claim files were preserved without comparing them.
-10. For the next task: add only the final missing habitation railing between the wall and existing railing; no other walkway, bridge or engineering changes. First verify the actual CJ-508c source is present.
