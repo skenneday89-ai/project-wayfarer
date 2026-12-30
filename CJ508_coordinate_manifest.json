@@ -1,0 +1,105 @@
+{
+  "coordinate_system": "X port negative, Y vertical, Z stations increasing aft, metres",
+  "deck_elevations": [
+    0,
+    3.4,
+    6.8
+  ],
+  "engineering_stations": {
+    "cargo": [
+      6,
+      26
+    ],
+    "workshop": [
+      26,
+      44
+    ],
+    "pumps": [
+      44,
+      60
+    ],
+    "generator": [
+      60,
+      84
+    ],
+    "aft_access": [
+      84,
+      90
+    ]
+  },
+  "habitation": {
+    "lab": [
+      6,
+      18
+    ],
+    "mess_recreation": [
+      18,
+      30
+    ],
+    "bunks": [
+      30,
+      42
+    ],
+    "medical_hygiene": [
+      42,
+      54
+    ],
+    "captain_docking": [
+      54,
+      60
+    ],
+    "generator_void": [
+      60,
+      84
+    ],
+    "central_passage_x": [
+      -1.4,
+      1.4
+    ],
+    "captain_side": "starboard",
+    "docking_side": "port"
+  },
+  "bridge": {
+    "command": [
+      6,
+      24
+    ],
+    "operations": [
+      24,
+      84
+    ],
+    "central_passage_x": [
+      -1.4,
+      1.4
+    ],
+    "first_operations_rooms": [
+      [
+        24,
+        30
+      ],
+      [
+        30,
+        36
+      ]
+    ]
+  },
+  "stairwell": {
+    "station": [
+      84,
+      90
+    ],
+    "L2_x": [
+      -10,
+      -7
+    ]
+  },
+  "door_status": "Doorway gaps modelled; most sliding door meshes pending",
+  "source_caveat": "Original GA-101 Rev B and GA-103 Rev G PDFs not present in attached files; reconstructed from approved conversation decisions and coordinated Rev G/I drawings.",
+  "CJ508a_corrections": [
+    "Generator gallery port guardrail split for transverse access",
+    "Aft cross-bridge guardrail ends at gallery edge",
+    "Captain room enclosed starboard with no generator gallery doorway",
+    "Docking room port side with aft bulkhead",
+    "First two bridge operations rooms divided at Z30 and each given corridor door"
+  ]
+}
